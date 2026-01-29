@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shoppers - AI-Powered Shopping Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <span class="logo-text">Smart Shoppers</span>
+                    </div>
+                    <nav class="nav-desktop">
+                        <a href="#features" class="nav-link">Features</a>
+                        <a href="#how-it-works" class="nav-link">How It Works</a>
+                        <a href="#about" class="nav-link">About</a>
+                        <button class="btn btn-outline btn-sm" onclick="showAdminDashboard()">Admin Login</button>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="badge">
+                            <i class="fas fa-sparkles"></i>
+                            <span>AI-Powered Shopping Experience</span>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            Shop Smarter.<br>
+                            Skip Queues.<br>
+                            <span class="text-primary">Bill Instantly.</span>
+                        </h1>
+                        
+                        <p class="hero-description">
+                            AI-powered shopping with automated billing & smart recommendations. 
+                            Experience the future of retail with seamless, queue-free checkout.
+                        </p>
+                        
+                        <div class="hero-actions">
+                            <button class="btn btn-primary btn-lg" onclick="showCustomerDashboard()">
+                                <i class="fas fa-shopping-cart"></i>
+                                Start Shopping
+                            </button>
+                            <button class="btn btn-outline btn-lg" onclick="showAdminDashboard()">
+                                <i class="fas fa-chart-bar"></i>
+                                Admin Dashboard
+                            </button>
+                        </div>
+
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <div class="stat-value">10K+</div>
+                                <div class="stat-label">Active Users</div>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <div class="stat-value">500+</div>
+                                <div class="stat-label">Partner Stores</div>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <div class="stat-value">99.9%</div>
+                                <div class="stat-label">Accuracy</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Illustration Area -->
+                    <div class="hero-illustration">
+                        <div class="illustration-card">
+                            <!-- Main Card - Shopping Interface -->
+                            <div class="shopping-card">
+                                <div class="shopping-card-header">
+                                    <div class="shopping-icon">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </div>
+                                    <div>
+                                        <div class="shopping-title">Scanning Items</div>
+                                        <div class="shopping-subtitle">3 items added</div>
+                                    </div>
+                                </div>
+                                <div class="shopping-items">
+                                    <div class="shopping-item">
+                                        <span>Organic Apples</span>
+                                        <span>$4.99</span>
+                                    </div>
+                                    <div class="shopping-item">
+                                        <span>Greek Yogurt</span>
+                                        <span>$5.99</span>
+                                    </div>
+                                    <div class="shopping-item highlight">
+                                        <span>Premium Coffee</span>
+                                        <span>$15.99</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Receipt -->
+                            <div class="floating-receipt">
+                                <div class="receipt-header">Receipt #1234</div>
+                                <div class="receipt-items">
+                                    <div class="receipt-row">
+                                        <span>Subtotal</span>
+                                        <span>$26.97</span>
+                                    </div>
+                                    <div class="receipt-row">
+                                        <span>Tax</span>
+                                        <span>$2.16</span>
+                                    </div>
+                                    <div class="receipt-divider"></div>
+                                    <div class="receipt-total">
+                                        <span>Total</span>
+                                        <span class="text-primary">$29.13</span>
+                                    </div>
+                                </div>
+                                <div class="receipt-progress"></div>
+                                <div class="receipt-status">Payment Complete</div>
+                            </div>
+
+                            <!-- Floating Analytics Card -->
+                            <div class="floating-analytics">
+                                <div class="analytics-header">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>Live Analytics</span>
+                                </div>
+                                <div class="analytics-bars">
+                                    <div class="bar" style="height: 40%"></div>
+                                    <div class="bar" style="height: 65%"></div>
+                                    <div class="bar" style="height: 45%"></div>
+                                    <div class="bar" style="height: 80%"></div>
+                                    <div class="bar" style="height: 60%"></div>
+                                    <div class="bar" style="height: 90%"></div>
+                                    <div class="bar" style="height: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Everything You Need</h2>
+                    <p class="section-subtitle">Powerful features for modern retail</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-blue">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="feature-title">Instant Checkout</h3>
+                        <p class="feature-description">
+                            Scan items with your phone and walk out. Automated billing eliminates checkout lines completely.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon bg-emerald">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                        <h3 class="feature-title">Smart Recommendations</h3>
+                        <p class="feature-description">
+                            AI-powered suggestions based on your preferences and shopping patterns for a personalized experience.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon bg-purple">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="feature-title">Secure & Trusted</h3>
+                        <p class="feature-description">
+                            Enterprise-grade security with encrypted transactions and real-time fraud detection.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <div class="logo-icon small">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <span class="logo-text">Smart Shoppers</span>
+                    </div>
+                    <p class="footer-text">© 2026 Smart Shoppers. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Customer Dashboard -->
+    <div id="customer-dashboard" class="page">
+        <!-- Top Navigation -->
+        <nav class="top-nav">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="nav-left">
+                        <button class="btn-icon mobile-only" onclick="showLandingPage()">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <span class="logo-text desktop-only">Smart Shoppers</span>
+                        </div>
+                    </div>
+
+                    <div class="nav-search desktop-only">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search products..." class="search-input">
+                    </div>
+
+                    <div class="nav-right">
+                        <button class="btn-icon cart-btn" onclick="showCart()">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span id="cart-badge" class="cart-badge hidden">0</span>
+                        </button>
+                        <button class="btn-icon desktop-only">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <button class="btn-icon mobile-only">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mobile Search -->
+                <div class="mobile-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search products..." class="search-input">
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard-main">
+            <div class="container">
+                <div class="dashboard-header">
+                    <h1 class="dashboard-title">Welcome back!</h1>
+                    <p class="dashboard-subtitle">Start shopping or scan items to add to your cart</p>
+                </div>
+
+                <!-- Dashboard Tiles -->
+                <div class="dashboard-tiles">
+                    <button class="dashboard-tile" onclick="showProductBrowsing()">
+                        <div class="tile-icon bg-blue">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <h3 class="tile-title">Browse Products</h3>
+                        <p class="tile-subtitle">Explore our catalog</p>
+                        <span class="tile-badge">2,450 items</span>
+                    </button>
+
+                    <button class="dashboard-tile">
+                        <div class="tile-icon bg-emerald">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3 class="tile-title">Scan Item</h3>
+                        <p class="tile-subtitle">Quick barcode scan</p>
+                        <span class="tile-badge badge-emerald">AI Powered</span>
+                    </button>
+
+                    <button class="dashboard-tile" onclick="showCart()">
+                        <div class="tile-icon bg-purple">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3 class="tile-title">Current Cart</h3>
+                        <p class="tile-subtitle">Review your items</p>
+                        <span id="cart-items-badge" class="tile-badge badge-purple">Empty</span>
+                    </button>
+
+                    <button class="dashboard-tile" onclick="showCart()" id="checkout-tile">
+                        <div class="tile-icon bg-orange">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3 class="tile-title">Checkout</h3>
+                        <p class="tile-subtitle">Complete purchase</p>
+                        <span class="tile-badge">Fast & Secure</span>
+                    </button>
+
+                    <button class="dashboard-tile tile-recommended">
+                        <div class="tile-icon bg-white">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 class="tile-title">Recommended</h3>
+                        <p class="tile-subtitle">Picks just for you</p>
+                        <span class="tile-badge badge-amber">4 new items</span>
+                    </button>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-card-content">
+                            <div>
+                                <p class="stat-card-label">Recent Orders</p>
+                                <p class="stat-card-value">12</p>
+                            </div>
+                            <div class="stat-card-icon bg-blue">
+                                <i class="fas fa-box"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-content">
+                            <div>
+                                <p class="stat-card-label">Total Saved</p>
+                                <p class="stat-card-value">$124.50</p>
+                            </div>
+                            <div class="stat-card-icon bg-green">
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-content">
+                            <div>
+                                <p class="stat-card-label">Rewards Points</p>
+                                <p class="stat-card-value">2,340</p>
+                            </div>
+                            <div class="stat-card-icon bg-purple">
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Product Browsing -->
+    <div id="product-browsing" class="page">
+        <!-- Header -->
+        <div class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <div class="page-header-left">
+                        <button class="btn-icon" onclick="showCustomerDashboard()">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <h1 class="page-title">Browse Products</h1>
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="showCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        Cart
+                        <span id="browse-cart-badge" class="badge-inline hidden">0</span>
+                    </button>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="product-search" placeholder="Search products..." class="search-input" oninput="filterProducts()">
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="browsing-layout">
+                <!-- Left Filter Panel -->
+                <div class="filter-panel">
+                    <div class="filter-card">
+                        <div class="filter-header">
+                            <i class="fas fa-filter"></i>
+                            <h2>Filters</h2>
+                        </div>
+
+                        <!-- Categories -->
+                        <div class="filter-section">
+                            <h3>Categories</h3>
+                            <div class="filter-options" id="category-filters">
+                                <!-- Categories will be populated by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="filter-section">
+                            <h3>Price Range</h3>
+                            <div class="filter-options" id="price-filters">
+                                <!-- Price ranges will be populated by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Clear Filters -->
+                        <div class="filter-clear" id="clear-filters" style="display: none;">
+                            <button class="btn btn-outline btn-sm" onclick="clearFilters()">Clear Filters</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid-container">
+                    <div class="product-count">
+                        Showing <span id="product-count">0</span> products
+                    </div>
+
+                    <div class="product-grid" id="product-grid">
+                        <!-- Products will be populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart & Billing -->
+    <div id="cart-billing" class="page">
+        <!-- Header -->
+        <div class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <div class="page-header-left">
+                        <button class="btn-icon" onclick="showCustomerDashboard()">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <div>
+                            <h1 class="page-title">Your Cart</h1>
+                            <p class="page-subtitle" id="cart-item-count">0 items</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Empty Cart -->
+            <div id="empty-cart" class="empty-cart">
+                <div class="empty-cart-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h2 class="empty-cart-title">Your cart is empty</h2>
+                <p class="empty-cart-text">Start adding items to your cart to checkout</p>
+                <button class="btn btn-primary" onclick="showProductBrowsing()">Continue Shopping</button>
+            </div>
+
+            <!-- Cart with Items -->
+            <div id="cart-content" class="cart-content hidden">
+                <div class="cart-layout">
+                    <!-- Cart Items -->
+                    <div class="cart-items" id="cart-items-list">
+                        <!-- Cart items will be populated by JS -->
+                    </div>
+
+                    <!-- Billing Card -->
+                    <div class="billing-card">
+                        <h2 class="billing-title">Order Summary</h2>
+                        
+                        <div class="billing-details">
+                            <div class="billing-row">
+                                <span>Subtotal</span>
+                                <span id="billing-subtotal">$0.00</span>
+                            </div>
+                            <div class="billing-row">
+                                <span>Tax (8%)</span>
+                                <span id="billing-tax">$0.00</span>
+                            </div>
+                            <div class="billing-row discount-row" id="discount-row" style="display: none;">
+                                <span class="text-green">Discount (5%)</span>
+                                <span class="text-green" id="billing-discount">-$0.00</span>
+                            </div>
+                        </div>
+
+                        <div class="billing-divider"></div>
+
+                        <div class="billing-total">
+                            <span>Total</span>
+                            <span class="text-primary" id="billing-total">$0.00</span>
+                        </div>
+
+                        <button class="btn btn-primary btn-lg" id="checkout-btn" onclick="handleCheckout()">
+                            <i class="fas fa-credit-card"></i>
+                            Generate Bill
+                        </button>
+
+                        <!-- Payment Icons -->
+                        <div class="payment-icons">
+                            <div class="payment-text">Secure payment via</div>
+                            <div class="payment-badges">
+                                <span class="payment-badge">VISA</span>
+                                <span class="payment-badge">MC</span>
+                                <span class="payment-badge">AMEX</span>
+                            </div>
+                        </div>
+
+                        <!-- Discount Message -->
+                        <div class="discount-message" id="discount-message" style="display: none;">
+                            🎉 You saved $<span id="discount-amount">0.00</span> on this order!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Receipt Modal -->
+        <div id="receipt-modal" class="modal hidden">
+            <div class="modal-overlay" onclick="closeReceipt()"></div>
+            <div class="receipt-panel">
+                <div class="receipt-content">
+                    <div class="receipt-header">
+                        <h2>Receipt</h2>
+                        <button class="btn-icon" onclick="closeReceipt()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+
+                    <div class="receipt-success">
+                        <div class="receipt-success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div>
+                            <p class="receipt-success-title">Payment Successful!</p>
+                            <p class="receipt-success-subtitle" id="receipt-order-id">Order #SS-000000</p>
+                        </div>
+                    </div>
+
+                    <div class="receipt-details">
+                        <div class="receipt-store">
+                            <p>Smart Shoppers</p>
+                            <p>Thank you for shopping with us!</p>
+                        </div>
+
+                        <div class="receipt-divider"></div>
+
+                        <div class="receipt-items-list" id="receipt-items">
+                            <!-- Receipt items will be populated by JS -->
+                        </div>
+
+                        <div class="receipt-divider"></div>
+
+                        <div class="receipt-summary">
+                            <div class="receipt-summary-row">
+                                <span>Subtotal</span>
+                                <span id="receipt-subtotal">$0.00</span>
+                            </div>
+                            <div class="receipt-summary-row">
+                                <span>Tax</span>
+                                <span id="receipt-tax">$0.00</span>
+                            </div>
+                            <div class="receipt-summary-row discount-row" id="receipt-discount-row" style="display: none;">
+                                <span class="text-green">Discount</span>
+                                <span class="text-green" id="receipt-discount">-$0.00</span>
+                            </div>
+                            <div class="receipt-divider"></div>
+                            <div class="receipt-total-row">
+                                <span>Total</span>
+                                <span class="text-primary" id="receipt-total">$0.00</span>
+                            </div>
+                        </div>
+
+                        <div class="receipt-date">
+                            <p id="receipt-date"></p>
+                        </div>
+                    </div>
+
+                    <div class="receipt-actions">
+                        <button class="btn btn-outline" onclick="downloadReceipt()">Download Receipt</button>
+                        <button class="btn btn-primary" onclick="continueShopping()">Continue Shopping</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="page">
+        <!-- Header -->
+        <div class="admin-header">
+            <div class="container">
+                <div class="admin-header-content">
+                    <div class="admin-header-left">
+                        <button class="btn-icon" onclick="showLandingPage()">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <div>
+                            <h1 class="admin-title">Admin Dashboard</h1>
+                            <p class="admin-subtitle">Store Analytics & Inventory Management</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">
+                        <i class="fas fa-sync-alt"></i>
+                        Refresh Data
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-blue">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <span class="kpi-badge badge-green">+12.5%</span>
+                    </div>
+                    <p class="kpi-label">Daily Sales</p>
+                    <p class="kpi-value">$6,842</p>
+                    <p class="kpi-note">vs. yesterday: $6,078</p>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-emerald">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="kpi-badge badge-green">+8.2%</span>
+                    </div>
+                    <p class="kpi-label">Active Customers</p>
+                    <p class="kpi-value">342</p>
+                    <p class="kpi-note">Online right now</p>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-purple">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <span class="kpi-badge badge-secondary">Healthy</span>
+                    </div>
+                    <p class="kpi-label">Inventory Levels</p>
+                    <p class="kpi-value">2,450</p>
+                    <p class="kpi-note">Total products in stock</p>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-amber">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <span class="kpi-badge badge-amber pulse">Action Needed</span>
+                    </div>
+                    <p class="kpi-label">Low Stock Alerts</p>
+                    <p class="kpi-value" id="low-stock-count">0</p>
+                    <p class="kpi-note">Items need reordering</p>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-grid">
+                <!-- Revenue Chart -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h2 class="chart-title">Weekly Revenue</h2>
+                            <p class="chart-subtitle">Sales performance over the last 7 days</p>
+                        </div>
+                        <i class="fas fa-chart-line text-green"></i>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="revenue-chart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Product Sales Chart -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h2 class="chart-title">Top Products</h2>
+                            <p class="chart-subtitle">Best sellers this week</p>
+                        </div>
+                        <i class="fas fa-shopping-cart text-primary"></i>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="product-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Distribution and Inventory -->
+            <div class="admin-bottom-grid">
+                <!-- Category Pie Chart -->
+                <div class="chart-card">
+                    <h2 class="chart-title">Category Distribution</h2>
+                    <div class="chart-container">
+                        <canvas id="category-chart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Inventory Table -->
+                <div class="inventory-table-card">
+                    <div class="inventory-header">
+                        <h2 class="chart-title">Inventory Status</h2>
+                        <span class="kpi-badge badge-amber" id="inventory-alert-badge">0 alerts</span>
+                    </div>
+                    <div class="table-container">
+                        <table class="inventory-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Stock</th>
+                                    <th>Status</th>
+                                    <th class="text-right">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inventory-tbody">
+                                <!-- Inventory items will be populated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
